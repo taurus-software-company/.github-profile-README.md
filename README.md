@@ -2,7 +2,7 @@
 
 
 
-# TAURUS SOFTWARE (`TAURUS SOFTWARE`)
+# TAURUS SOFTWARE (`T4URUS SOFTWARE`)
 
 **Solving Your IT Problems. Securing Your Future.**
 
