@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./public/assets/og-image.png" alt="T4URUS SOFTWARE — Solving Your IT Problems. Securing Your Future." width="760" />
 
-# TAURUS SOFTWARE (`T4URUS SOFTWARE`)
+
+# TAURUS SOFTWARE (`TAURUS SOFTWARE`)
 
 **Solving Your IT Problems. Securing Your Future.**
 
